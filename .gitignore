@@ -1,0 +1,11 @@
+test.json
+prod.json
+aws.json
+contabo.json
+prod_jz.json
+prod_sy.json
+/conf
+/target
+Cargo.lock
+*.log
+/python/data
